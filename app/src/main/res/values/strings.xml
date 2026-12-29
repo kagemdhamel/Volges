@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Volges</string>
+    <string name="developer_name">Kagemdhamel Vibecode</string>
+    <string name="app_description">Volges Volume Gesture aplikasi ini berguna untuk kamu yang mengalami kerusakan pada tombol fisik volume pada Android kamu. Aplikasi ini gratis dan semoga bermanfaat.</string>
+    <string name="accessibility_service_label">Volges Volume Gesture</string>
+    <string name="accessibility_service_description">Menampilkan zona gesture sentuh tipis di 30% bagian atas tepi layar dan area status bar untuk membuka panel volume bawaan Android atau mengatur suara secara langsung, termasuk di layar kunci (lock screen), tanpa mengganggu navigasi gesture kembali di bagian bawah layar. Layanan ini tidak membaca isi layar, ketikan, atau data pribadi Anda.</string>
+    <string name="tile_label_volume">Panel Volume</string>
+
+    <string name="notification_channel_name">Layanan Gesture Volume</string>
+    <string name="notification_channel_description">Menjaga area gesture volume di tepi atas layar tetap aktif di latar belakang.</string>
+    <string name="notification_service_title">Volges aktif</string>
+    <string name="notification_service_text">Geser tepi atas atau status bar untuk membuka panel volume sistem.</string>
+    <string name="notification_action_open_panel">Buka Panel</string>
+    <string name="notification_action_stop">Hentikan</string>
+
+    <string name="nav_beranda">Beranda</string>
+    <string name="nav_gesture">Gesture</string>
+</resources>

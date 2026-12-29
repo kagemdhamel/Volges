@@ -1,0 +1,6 @@
+{
+  "name": "Volges",
+  "description": "Volges Volume Gesture aplikasi ini berguna untuk kamu yang mengalami kerusakan pada tombol fisik volume pada Android kamu. Aplikasi ini gratis dan semoga bermanfaat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
