@@ -27,7 +27,9 @@ Unduh file APK terbaru pada halaman **Release GitHub** repositori ini:
 - Pilih rilis terbaru **Volges**, lalu unduh file `Volges-*.apk`.
 - Pasang APK di perangkat Android Anda (aktifkan izin *Install from unknown sources* jika diminta).
 
-> Jika Anda ingin membuild sendiri dari source code, buka folder proyek ini di **Android Studio**, lalu pilih **Build > Generate Signed App Bundle / APK**.
+> Jika Anda ingin membuild otomatis di GitHub:
+> 1. Jalankan workflow **Actions > Generate Temporary Keystore JKS**, unduh artifact `volges-temp-keystore`, lalu simpan `KEYSTORE_BASE64`, `STORE_PASSWORD`, dan `KEY_PASSWORD` ke **Settings > Secrets and variables > Actions** (hapus artifact run setelah disalin).
+> 2. Jalankan workflow **Actions > Build Release APK** secara manual (masukkan `version_name`, misalnya `1.0.0`) atau push git tag seperti `v1.0.0`. `versionCode` otomatis dihitung dari SemVer (`MAJOR*10000 + MINOR*100 + PATCH`, contoh `1.2.3` → `10203`) dan APK ter-sign bernama `Volges-v<versionName>-<versionCode>.apk` otomatis terunggah ke **Releases**.
 
 ---
 

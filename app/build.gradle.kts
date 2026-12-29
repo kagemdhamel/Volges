@@ -16,8 +16,8 @@ android {
     applicationId = "com.aistudio.gesersuara.kvnrtx"
     minSdk = 24
     targetSdk = 37
-    versionCode = 1
-    versionName = "1.0"
+    versionCode = (System.getenv("VERSION_CODE") ?: findProperty("versionCode")?.toString())?.toIntOrNull() ?: 1
+    versionName = System.getenv("VERSION_NAME") ?: findProperty("versionName")?.toString() ?: "1.0.0"
 
     testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
   }
